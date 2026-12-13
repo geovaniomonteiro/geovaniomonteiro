@@ -4,9 +4,9 @@
 
 Cientista social pela **FFLCH-USP** e **mestrando em Ciência Política na USP a partir de 2027**. Sócio e analista de dados e inteligência eleitoral na [Quadrify](https://quadrify.com.br/).
 
-Interesses: desigualdades no ensino superior e migração estudantil · transferência de renda e políticas sociais · comportamento eleitoral · métodos quantitativos.
+Interesses: comportamento eleitoral · transferência de renda e políticas sociais · partidos e competição eleitoral · ensino superior e migração estudantil · métodos quantitativos.
 
-🌐 [Site](https://geovaniomonteiro.github.io) · 📄 [Lattes](http://lattes.cnpq.br/8405682747194500) · 🆔 [ORCID](https://orcid.org/0009-0005-8991-3352) · 💼 [LinkedIn](https://www.linkedin.com/in/geovaniomonteiro) · 📰 [Saiba Onde](https://saibaonde.quadrify.com.br/)
+🌐 [Site](https://geovaniomonteiro.github.io) · 📄 [Lattes](http://lattes.cnpq.br/8405682747194500) · 🆔 [ORCID](https://orcid.org/0009-0005-8991-3352) · ✉️ [E-mail](mailto:geovanioalvesmonteiro@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/geovaniomonteiro) · 📰 [Saiba Onde](https://saibaonde.quadrify.com.br/)
 
 #### Pesquisa
 - **Migração estudantil e desigualdades no ensino superior** (Iniciação Científica FAPESP, CEM-USP, 2024–2026; orientação de Marta Arretche; estágio BEPE na Loyola University Chicago com Patrick Cunha Silva). Apresentada na MPSA 2026, Chicago.
